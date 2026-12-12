@@ -88,6 +88,7 @@
 
 | | 작품 | 장르 | 플랫폼 | 핵심 포인트 |
 |:---:|---|---|:---:|---|
+| 🌑 | [**RULE (가제) · 어두운 길**](portfolio/RULE.pdf) | 규칙 괴담 1인칭 심리 공포 | PC | 개발 중 · [브라우저 플레이](https://sinds486.github.io/rule-play/) — 관찰로만 규칙을 찾는 생존 공포 |
 | 🧟 | [**The Apocalypse**](portfolio/The_Apocalypse.pdf) | 오픈월드 액션 서바이벌 RPG | PC | 선택지 기반 성향 · 세력 이동 · 좀비화 루트 · 다중 엔딩 |
 | 🌙 | [**꿈을 Dream**](portfolio/Dream.pdf) | 액션 어드벤처 (멀티 장르) | PC · 콘솔 | 퍼즐 · 타워 디펜스 · 플랫포머 · FPS를 한 게임에 |
 | 🐟 | [**루시드 씨**](portfolio/Lucid.pdf) | 경영 시뮬레이션 + 잠수 액션 | PC (Steam) | 낮에는 아쿠아리움 경영, 밤에는 꿈속 낚시 · 잠수 |
@@ -135,6 +136,49 @@
 <img src="https://img.shields.io/badge/VIEW%20GAME%20LIST-667eea?style=for-the-badge"/>
 </a>
 </div>
+
+<br>
+
+## 🕹️ Now Developing — Playable Build
+
+<table>
+<tr>
+<td width="56%" valign="top">
+
+### 🌑 어두운 길 <sub>RULE (가제) · 에피소드 1</sub>
+
+*규칙 괴담 기반 1인칭 심리 공포 · Unity 6*
+
+뒤를 돌아볼 수 없는 어두운 시골 길. 발소리로만 느껴지는 귀신에게 쫓기며 **가로등의 깜빡임을 읽고**, **가로등 숫자를 외워** 갈림길 3곳을 연속으로 맞혀야 빠져나갈 수 있습니다.
+
+<a href="https://sinds486.github.io/rule-play/">
+<img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C%20%EB%B0%94%EB%A1%9C%20%ED%94%8C%EB%A0%88%EC%9D%B4-c9343d?style=for-the-badge"/>
+</a>
+<a href="portfolio/RULE.pdf">
+<img src="https://img.shields.io/badge/%EA%B8%B0%ED%9A%8D%EC%84%9C%20%EB%B3%B4%EA%B8%B0-f0b648?style=for-the-badge&logoColor=black"/>
+</a>
+
+</td>
+<td width="44%" valign="top">
+
+**🎮 조작**
+
+| 키 | 행동 |
+|---|---|
+| 화면 클릭 | 시작 |
+| `W` `A` `S` `D` | 이동 |
+| 마우스 | 시점 |
+| `Shift` | 달리기 |
+| `Ctrl` | 웅크리기 |
+| `Z` | 숨참기 |
+| `ESC` | 마우스 풀기 |
+
+🎧 헤드폰을 권장합니다.<br>
+💻 PC 크롬 · 엣지 기준 · 개발 중인 빌드입니다.
+
+</td>
+</tr>
+</table>
 
 <br>
 
